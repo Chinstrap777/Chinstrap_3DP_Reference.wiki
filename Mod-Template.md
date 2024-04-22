@@ -5,7 +5,7 @@
 * This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
 * Be sure to use 2 spaces at the end of a line to force a break.  
 ```
-This is how you create a copy-able code line```  
+This is how you create a copy-able code line ```  
 * Pros of this mod:  
     * Pro #1  
     * Pro #2  
