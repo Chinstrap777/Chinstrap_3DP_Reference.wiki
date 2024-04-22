@@ -45,7 +45,7 @@ This is how you create a copy-able code line
         - [video](https://youtu.be/4kJ_ahcDnwE?si=lfLyZSnfYw8mdQuE)  
     - substep 2  
   
-**NOTE: Add/remove bearing balls so that the rail almost moves freely under its own weight or only needs minimal force to move.**. 
+**NOTE: Add/remove bearing balls so that the rail almost moves freely under its own weight or only needs minimal force to move.**  
   
     - Lubricate the components  
         - Use a lubricant that is recommended for linear rails and will withstand the expected chamber temperatures.  
