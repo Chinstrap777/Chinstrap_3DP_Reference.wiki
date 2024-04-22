@@ -1,3 +1,5 @@
+![2024-02-25_a8cc5b0dae32e](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/assets/147956858/6393b15f-1a75-4770-a323-a449ca63d688)
+
 ## Model
 Bootycall https://makerworld.com/en/models/204907 
 
