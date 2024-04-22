@@ -1,0 +1,23 @@
+## Model
+Bootycall https://makerworld.com/en/models/204907 
+
+## BOM
+Carriage:
+2x - M2x4x3.5 heated inserts
+14x - M3x4x5 heated inserts
+1x - M3x40 FHCS (securing bolt that replaces the top rod)
+4x -M3x6 or M3x8 FHCS (fasten MGN12H carriage to printed part)
+2x - M3x6 BHCS or SHCS (cable clip)
+ 
+XY joint extra hardware:
+2x - M6x10 grub/set screw
+ 
+Rail +Carriage:
+1x - 320mm (K1) or 400mm (K1Max) MGN12 rail
+1x - MGN12H Carriage
+ 
+These can be purchased as a bundle globally from AliExpress:
+ 
+[K1 ](https://www.aliexpress.us/item/3256801362800611.html)or [K1Max](https://www.aliexpress.us/item/2251832857071617.html)
+
+## Assembly
