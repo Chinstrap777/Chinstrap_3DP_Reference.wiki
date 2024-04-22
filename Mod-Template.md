@@ -1,9 +1,15 @@
 # Model
-[BootycallJones' Linear Rail Gantry](https://makerworld.com/en/models/204907) 
+[link to Model](https://www.anywebsite.com) 
 
 # Information  
-- This mod requires the installation of [BootycallJones' A/B Motor Mounts and Tensioners](https://makerworld.com/en/models/200699#profileId-289785) from the Flanged Bearing Gantry Project  
-- You will lose about 10 mm of Y travel. 
+* This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
+
+* Pros of this mod:
+*    Pro #1
+*    Pro #2 
+* Cons of this mod:
+*    Con #1
+*    Con #2
 
 # BOM
 
