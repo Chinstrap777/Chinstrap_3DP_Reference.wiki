@@ -48,7 +48,7 @@ These can be purchased as a bundle globally from AliExpress:
     - Remove the carriage from the rail
         - Lay the rail/carriage face down on a table.
         - Remove one of the carriage stops and set it aside.
-        - Carefully remove the rail from the carriage by sliding it off. The bearing balls should remain in the carriage.
+        - Carefully remove the rail from the carriage by sliding it off. The bearing balls should remain in the carriage. [video](https://youtu.be/4kJ_ahcDnwE?si=lfLyZSnfYw8mdQuE)  
     - Clean the components
         - Soak the carriage and rail in IPA to remove all of the shipping protectant for 24 hours.
         - Wipe and fully dry the components.
