@@ -27,7 +27,7 @@ These can be purchased as a bundle globally from AliExpress:
 0.6 Perimeters/walls  
 50% infill  
 tree supports  
-| Default | Left align |
+| Parameter | Setting |
 | :- | :- |
 | Layer Height | 0.2 |
 | Perimeters/walls | 0.6 |
