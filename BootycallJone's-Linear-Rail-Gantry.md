@@ -27,12 +27,13 @@ These can be purchased as a bundle globally from AliExpress:
 0.6 Perimeters/walls  
 50% infill  
 tree supports  
-| Default | Left align | Center align | Right align |
-| :- | :- | :- | :- |
-| 9999999999 | 9999999999 | 9999999999 | 9999999999 |
-| 999999999 | 999999999 | 999999999 | 999999999 |
-| 99999999 | 99999999 | 99999999 | 99999999 |
-| 9999999 | 9999999 | 9999999 | 9999999 |
+| Default | Left align |
+| :- | :- |
+| Layer Height | 0.2 |
+| Perimeters/walls | 0.6 |
+| Top/Bottom | 1 mm |
+| infill | 50% |
+| supports | tree |
 
 
 # Assembly  
