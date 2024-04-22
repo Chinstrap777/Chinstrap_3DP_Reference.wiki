@@ -1,10 +1,4 @@
 # Welcome to the Chinstrap's 3D Printing Wiki!
 
-***
-
-```
-this is markdown
-on multiple lines
-```
-```this is a command```
+Navigate using the toolbar on the right.
 
