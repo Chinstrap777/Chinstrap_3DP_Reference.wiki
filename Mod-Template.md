@@ -5,11 +5,11 @@
 * This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
 
 * Pros of this mod:
-    *Pro #1
-    *Pro #2 
+    * Pro #1
+    * Pro #2 
 * Cons of this mod:
-    *Con #1
-    *Con #2
+    * Con #1
+    * Con #2
 
 # BOM
 
