@@ -22,6 +22,9 @@ This is how you create a copy-able code line
 | Item #2 | 1 | [Amazon](https://www.amazon.com)
 | Item #3 | 1 | [Amazon](https://www.amazon.com)
 
+# Tools required
+- 2.5mm hex key  
+  
 # Recommended Print Setting  
   
 | Parameter | Setting |
