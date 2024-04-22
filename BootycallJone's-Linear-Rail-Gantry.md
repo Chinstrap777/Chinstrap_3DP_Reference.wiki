@@ -33,7 +33,10 @@ These can be purchased as a bundle globally from AliExpress:
 | Perimeters/walls | 0.6 |
 | Top/Bottom | 1 mm |
 | infill | 50% |
-| supports | tree |
+| supports | tree |  
+| Brim | 8 mm |  
+
+**INSERT ORIENTATION PREVIEW HERE**
 
 
 
