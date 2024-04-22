@@ -23,10 +23,7 @@ These can be purchased as a bundle globally from AliExpress:
 [K1 ](https://www.aliexpress.us/item/3256801362800611.html)or [K1Max](https://www.aliexpress.us/item/2251832857071617.html)  
 
 # Print Settings  
-0.2 Layer Height  
-0.6 Perimeters/walls  
-50% infill  
-tree supports  
+  
 | Parameter | Setting |
 | :- | :- |
 | Layer Height | 0.2 |
