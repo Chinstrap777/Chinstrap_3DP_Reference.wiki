@@ -1,6 +1,6 @@
 > # Model
 [link to markdown cheatsheat and example hyperlinked text](https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file#lists)  
-  
+Place a picture of the mod here  
 # Information  
 * This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
 * Be sure to use 2 spaces at the end of a line to force a break.  
