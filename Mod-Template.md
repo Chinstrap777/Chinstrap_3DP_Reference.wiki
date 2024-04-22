@@ -45,8 +45,5 @@ This is how you create a copy-able code line
         - [video](https://youtu.be/4kJ_ahcDnwE?si=lfLyZSnfYw8mdQuE)  
     - substep 2  
   
-- [XY Joints Assembly](https://docs.google.com/document/d/13FziAajVrfHMsXNUPVWEJ_OhXhJzXreVzjQ5gYJWXsE/edit)
-    - Follow the guide.
-    - Install the rail into the XY Joints.
-    - Install the 2 ea. M6 grub screws from the top to secure the rail to the joints.   
-    - FINISH INSTRUCTIONS
+# Credits
+- Be sure to give credit to those who have helped you and others with this mod.
