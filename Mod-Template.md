@@ -44,8 +44,10 @@
         - Soak the carriage and rail in IPA to remove all of the shipping protectant for 24 hours.
         - Wipe and fully dry the components.
     - Assemble the carriage
-        - Place the bearing balls back into the carriage. If you lost some, or need more preload the rails listed use 3/32 solid chrome steel bearings (G25). 
-**NOTE: Add/remove bearing balls so that the rail almost moves freely under its own weight or only needs minimal force to move.**
+        - Place the bearing balls back into the carriage. If you lost some, or need more preload the rails listed use 3/32 solid chrome steel bearings (G25).  
+  
+**NOTE: Add/remove bearing balls so that the rail almost moves freely under its own weight or only needs minimal force to move.**. 
+  
     - Lubricate the components
         - Use a lubricant that is recommended for linear rails and will withstand the expected chamber temperatures.
         - Carefully force the lubricant into the bearings, cycling them until well lubricated.
@@ -56,8 +58,10 @@
 
 - X Carriage
     - Install the 2 ea. M2x4x3.5 heat inserts on the bottom for mounting the heatbreak.
-    - Install the 14 M3x4x5 heated inserts.
-**NOTE: Install Heat inserts using a soldering iron at 260C.**
+    - Install the 14 M3x4x5 heated inserts.  
+  
+**NOTE: Install Heat inserts using a soldering iron at 260C.**  
+  
 - [XY Joints Assembly](https://docs.google.com/document/d/13FziAajVrfHMsXNUPVWEJ_OhXhJzXreVzjQ5gYJWXsE/edit)
     - Follow the guide.
     - Install the rail into the XY Joints.
