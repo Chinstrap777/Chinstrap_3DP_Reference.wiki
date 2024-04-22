@@ -12,7 +12,11 @@
     * Con #2
 
 # BOM
-
+| Description | QTY | Link to product
+| :- | :- | :-
+| Item #1 | 1 | [Amazon](https://www.amazon.com)  
+| Item #2 | 1 | [Amazon](https://www.amazon.com)
+| Item #3 | 1 | [Amazon](https://www.amazon.com)
 
 # Print Setting Recommendations  
   
