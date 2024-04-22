@@ -18,7 +18,7 @@
 | Item #2 | 1 | [Amazon](https://www.amazon.com)
 | Item #3 | 1 | [Amazon](https://www.amazon.com)
 
-# Print Setting Recommendations  
+# Recommended Print Setting  
   
 | Parameter | Setting |
 | :- | :- |
