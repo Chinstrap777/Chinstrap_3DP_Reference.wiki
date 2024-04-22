@@ -47,7 +47,7 @@ This is how you create a copy-able code line
   
 **NOTE: Add/remove bearing balls so that the rail almost moves freely under its own weight or only needs minimal force to move.**  
   
-    - Lubricate the components  
+- Lubricate the components  
         - Use a lubricant that is recommended for linear rails and will withstand the expected chamber temperatures.  
         - Carefully force the lubricant into the bearings, cycling them until well lubricated.  
         - Install the carriage onto the rail.  
@@ -59,7 +59,7 @@ This is how you create a copy-able code line
     - Install the 2 ea. M2x4x3.5 heat inserts on the bottom for mounting the heatbreak.
     - Install the 14 M3x4x5 heated inserts.  
   
-**NOTE: Install Heat inserts using a soldering iron at 260C.**  
+** NOTE: Install Heat inserts using a soldering iron at 260C. **  
   
 - [XY Joints Assembly](https://docs.google.com/document/d/13FziAajVrfHMsXNUPVWEJ_OhXhJzXreVzjQ5gYJWXsE/edit)
     - Follow the guide.
