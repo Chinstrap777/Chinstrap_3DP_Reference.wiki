@@ -2,7 +2,7 @@
 # Model
 [Adapter for M5P](https://makerworld.com/en/models/200715)   
 
-[Google doc instructions](https://github.com/K1-Klipper/K1-Max-Manta-Conversion/tree/main/Conversion/M5P)  
+[Github instructions](https://github.com/K1-Klipper/K1-Max-Manta-Conversion/tree/main/Conversion/M5P)  
   
 # Credits
 - Thanks to BootycallJones and SBToonz for their extensive work on this project.
