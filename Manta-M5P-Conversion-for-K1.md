@@ -1,7 +1,7 @@
-> # Model
-[Adapter for ](https://makerworld.com/en/models/200715)  
-Place a picture of the mod here  
 ![2024-02-23_291a74a6c1543-2](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/assets/147956858/79a30e48-6653-410c-b6e1-87987ff5b902)
+> # Model
+[Adapter for M5P](https://makerworld.com/en/models/200715)   
+
 
 # Information  
 * This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
