@@ -48,5 +48,21 @@ This is how you create a copy-able code line
         - [video](https://youtu.be/4kJ_ahcDnwE?si=lfLyZSnfYw8mdQuE)  
     - substep 2  
   
+# Configuration
+- Provide one copy-able block to add into printer.cfg  
+```  
+[stepper_x]
+step_pin: PC2
+dir_pin: !PB9
+enable_pin: !PC3
+microsteps: 32
+rotation_distance: 72
+endstop_pin: tmc2209_stepper_x:virtual_endstop
+position_endstop: 306.5
+position_min: -2
+position_max: 306.5
+homing_speed: 36
+homing_retract_dist:0
+```  
 # Credits
 - Be sure to give credit to those who have helped you and others with this mod.
