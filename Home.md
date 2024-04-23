@@ -9,5 +9,7 @@ Navigate using the "Pages" toolbar on the right (desktop) or bottom (mobile).
 [The 100 v1.1 Wiki](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/The-100-v1.1)
   
 [The 100 v1.1 Mods](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/The-100-v1.1-Mods)
+
+[Extruders](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Extruders)
  
 
