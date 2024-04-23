@@ -8,7 +8,9 @@ This is a wiki for the Creality K1.
   
 ###  Main Controller Board  
   
-[Pinout](https://docs.google.com/presentation/d/1f6kJbMq7uSggC33zmIfcTPdG6r50PbbDut14u9vAcZA/edit?usp=sharing)
+[Pinout](https://docs.google.com/presentation/d/1f6kJbMq7uSggC33zmIfcTPdG6r50PbbDut14u9vAcZA/edit?usp=sharing)  
+  
+[Technical notes](https://github.com/pmetzger/K1TechManual)  
   
 ### Leveling MCU  
   
