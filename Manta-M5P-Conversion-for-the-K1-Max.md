@@ -1,1 +1,1 @@
-test
+[Google Doc Instructions](https://docs.google.com/document/d/1VK20QaUV4w-I1MvuPVuo-FZtEG8pKhVRsnLmAtzMESI/edit?usp=sharing)
