@@ -49,7 +49,8 @@ This is how you create a copy-able code line
     - substep 2  
   
 # Configuration
-- Provide one copy-able block to add into printer.cfg  
+- Provide one copy-able block to add into printer.cfg. You may add more blocks if there are separate areas to copy/paste
+  
 ```  
 [stepper_x]
 step_pin: PC2
@@ -64,5 +65,18 @@ position_max: 306.5
 homing_speed: 36
 homing_retract_dist:0
 ```  
+  
+Then add another block for macros.  
+  
+```  
+[gcode_macro LOAD_MATERIAL]
+gcode:
+  LOAD_MATERIAL_CLOSE_FAN2
+  M109 S{printer.custom_macro.default_extruder_temp}
+  G91
+  G1 E80 F180
+  LOAD_MATERIAL_RESTORE_FAN2
+```  
+  
 # Credits
 - Be sure to give credit to those who have helped you and others with this mod.
