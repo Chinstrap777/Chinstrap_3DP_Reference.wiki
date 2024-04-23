@@ -6,7 +6,9 @@ This is a wiki for the Creality K1.
   
 ## Electronics  
   
-###  Controller Board  
+###  Main Controller Board  
+  
+[Pinout](https://docs.google.com/presentation/d/1f6kJbMq7uSggC33zmIfcTPdG6r50PbbDut14u9vAcZA/edit?usp=sharing)
   
 ### Leveling MCU  
   
