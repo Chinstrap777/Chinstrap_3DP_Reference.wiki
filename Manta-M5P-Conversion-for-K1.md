@@ -1,5 +1,5 @@
 ![2024-02-23_291a74a6c1543-2](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/assets/147956858/79a30e48-6653-410c-b6e1-87987ff5b902)
-> # Model
+# Model
 [Adapter for M5P](https://makerworld.com/en/models/200715)   
 
 
