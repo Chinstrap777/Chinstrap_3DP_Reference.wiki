@@ -2,29 +2,7 @@
 # Model
 [Adapter for M5P](https://makerworld.com/en/models/200715)   
 
-
-# Information  
-See linked doc  
-  
-See linked doc  
-
-# BOM
-See linked doc  
-
-# Tools required
-See linked doc  
-  
-# Recommended Print Setting  
-  
-See linked doc  
-  
-# Assembly \ Installation  
-  
-See linked doc  
-  
-# Configuration  
-  
-See linked doc  
+[Google doc instructions](https://github.com/K1-Klipper/K1-Max-Manta-Conversion/tree/main/Conversion/M5P)  
   
 # Credits
 - Thanks to BootycallJones and SBToonz for their extensive work on this project.
