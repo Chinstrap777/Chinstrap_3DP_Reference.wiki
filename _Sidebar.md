@@ -14,4 +14,4 @@ Components
   
 * [Stepper Motors](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Stepper-Motors)
  
-*[Bed Plates](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Bed-Plate)
+* [Bed Plates](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Bed-Plate)
