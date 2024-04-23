@@ -18,7 +18,11 @@ This is a wiki for the Creality K1.
   
 ### Linear Rods  
   
-
+### Linear Bearings  
+  
+### Linear Bushings  
+  
+* The linear bushings that come on the K1 are made of brass with graphite inserts throughout. There are 2 of them in the X Carriage. It is not recommended to lubricate them, even though Creality has.  
   
 # Common issues  
   
@@ -39,6 +43,9 @@ This is a wiki for the Creality K1.
 ## Filament Sensor  
   
 ## MCU  
+  
+## Graphite Bushings
+* Creality lubricated the graphite bushings at the factory. It is not recommended to lubricate graphite bushings as the graphite serves as an adequate dry lubricant for linear motion along the X rods. Speed and acceleration limits are known to be degraded by the buildup of the sticky mixture of graphite and lubricant. To correct this issue, disassemble the X carriage and remove the bushings. Clean the bushings using 90-100% IPA and thoroughly drying out prior to installation. While you're at it, consider [removal of the bushing tension springs](insert link here) and adding the [bent washer mod](insert link here).
   
 # Troubleshooting  
   
