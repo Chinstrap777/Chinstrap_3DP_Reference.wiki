@@ -3,3 +3,5 @@ List of K1 Mods
 [BootycallJone's Linear Rail Gantry](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/BootycallJone's-Linear-Rail-Gantry)  
   
 [Manta M5P Conversion for the K1](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Manta-M5P-Conversion-for-K1)  
+  
+[Manta M5P Conversion for the K1 Max](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Manta-M5P-Conversion-for-the-K1-Max)
