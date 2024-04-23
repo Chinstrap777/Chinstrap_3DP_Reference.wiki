@@ -22,7 +22,7 @@ This is a wiki for the Creality K1.
   
 ### Linear Bushings  
   
-* The linear bushings that come on the K1 are made of brass with graphite inserts throughout. There are 2 of them in the X Carriage. It is not recommended to lubricate them, even though Creality has.  
+* The linear bushings that come on the K1 are made of brass with graphite inserts throughout. There are 2 of them in the X Carriage. It is not recommended to lubricate them, even though Creality has.  [Fix this issue](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Creality-K1-Wiki#graphite-bushings)
   
 # Common issues  
   
