@@ -1,0 +1,1 @@
+[Firmware guide](https://www.openk1.org/index.php/articles/rooting-the-k1-max-and-ke)
