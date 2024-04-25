@@ -3,7 +3,6 @@
 [Instructions](https://cdn.discordapp.com/attachments/1181890048933773312/1232342135039328316/FAQ_v1.1_-_Use_microprobe_for_K1_EN.pdf?ex=662bbe8c&is=662a6d0c&hm=d4c5826d37a8aefa9622577fae15c1e4188993c7363760a0c97ee4add1d0a4d5&)
 
 > # Model
-[link to markdown cheatsheat and example hyperlinked text](https://github.com/lifeparticle/Markdown-Cheatsheet?tab=readme-ov-file#lists)  
 Place a picture of the mod here  
 # Information  
 * This mod requires the installation of [Other Prerequisite Mod Link](https://www.anywebsite.com)  
