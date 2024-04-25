@@ -65,6 +65,13 @@ This is a wiki for the Creality K1.
 9. Plug the part cooling fan back in.
 10. Re-install the toolhead cover with the two M3 screws.
   
+  
+## Stepper VFAs  
+  
+* **PROBLEM: **The stock stepper motors on the K1 series are underpowered and have resonances at the typical printing frequencies used. Also the 36T idlers keep the motors at these frequencies.  
+
+* **SOLUTION: **Replace the stock steppers with recommended ones like LDO 42STH48-2504 AC, LDO 42STH48-2504MAC, or Stepper Online 17HS19-2004. Also replace the stock idlers with 20T or 16T. Recommended microsteps at 16-32 for 0.9 deg steppers and 32-64 for 1.8 deg steppers.
+
 # Troubleshooting  
   
 # Maintenance  
