@@ -49,7 +49,9 @@ This is a wiki for the Creality K1.
 ## MCU  
   
 ## Graphite Bushings
-* Creality lubricated the graphite bushings at the factory. It is not recommended to lubricate graphite bushings as the graphite serves as an adequate dry lubricant for linear motion along the X rods. Speed and acceleration limits are known to be degraded by the buildup of the sticky mixture of graphite and lubricant. To correct this issue, disassemble the X carriage and remove the bushings. Clean the bushings using 90-100% IPA and then thoroughly dry them out prior to installation. While you're at it, consider [removal of the bushing tension springs](insert link here) and adding the [bent washer mod](insert link here).
+* **PROBLEM:** Creality lubricated the graphite bushings at the factory. It is not recommended to lubricate graphite bushings as the graphite serves as an adequate dry lubricant for linear motion along the X rods. Speed and acceleration limits are known to be degraded by the buildup of the sticky mixture of graphite and lubricant. 
+  
+* **SOLUTION:** Disassemble the X carriage and remove the bushings. Clean the bushings using 90-100% IPA and then thoroughly dry them out prior to installation. While you're at it, consider [removal of the bushing tension springs](insert link here) and adding the [bent washer mod](insert link here).
   
 ## bushing tension springs
   
