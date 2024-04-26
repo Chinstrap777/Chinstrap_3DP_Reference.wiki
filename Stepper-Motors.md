@@ -1,4 +1,15 @@
 # Stepper Motors
 ## This is a list of stepper motors
-* NEMA 14
-* NEMA 17
+* NEMA 14  
+* NEMA 17  
+    * LDO 42STH48-2504 SERIES  
+        * LDO 42STH48-2504AC  
+            * LDO 42STH48-2504MAC  
+        * LDO 42STH48-2504AH  
+        * LDO 42STH48-2504AC(R)  
+        * LDO 42STH48-2504AC(S46)  
+        * LDO 42STH48-2504AC(S55)  
+        * LDO 42STH48-2504MAC  
+        * LDO 42STH48-2504MAC(S55)  
+  
+* NEMA 21  
