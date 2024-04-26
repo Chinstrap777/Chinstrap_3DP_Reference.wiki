@@ -20,4 +20,4 @@ Creality Mods
 * [Destinal’s Pre‐Rooted Firmware for the Nebula Pad](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Destinal’s-Pre%E2%80%90Rooted-Firmware-for-the-Nebula-Pad)
 
 [Klipper](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klipper) 
-* [Klippain Shake Tune](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klipper)
+* [Klippain Shake Tune](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klippain-Shake-Tune)
