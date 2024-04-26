@@ -15,3 +15,5 @@ Components
 * [Stepper Motors](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Stepper-Motors)
  
 * [Bed Plates](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Bed-Plate)
+
+Destinal’s Pre‐Rooted Firmware for the Nebula Pad
