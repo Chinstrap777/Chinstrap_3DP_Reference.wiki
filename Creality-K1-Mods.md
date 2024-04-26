@@ -1,6 +1,8 @@
 List of K1 Mods
 
-[BootycallJone's Linear Rail Gantry](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/BootycallJone's-Linear-Rail-Gantry)  
+[BootycallJones' Linear Rail Gantry](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/BootycallJone's-Linear-Rail-Gantry)  
+  
+[BootycallJones' Flanged Bearing Project](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/BootycallJones’-Flanged-Bearing-Project)
   
 [Manta M5P Conversion for the K1](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Manta-M5P-Conversion-for-K1)  
   
