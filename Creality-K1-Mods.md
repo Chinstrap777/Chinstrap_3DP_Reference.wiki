@@ -8,3 +8,5 @@ List of K1 Mods
   
   
 [Pellcorp’s Probes](https://github.com/pellcorp/creality/wiki)  
+
+[Destinal's](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Destinal’s-Pre%E2%80%90Rooted-Firmware-for-the-Nebula-Pad)
