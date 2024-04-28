@@ -1,3 +1,6 @@
+<div style="background-color: #f0f0f0; padding: 10px;">
+    Here is some text with a gray background color!
+
 # Stepper Motors
 ## This is a list of stepper motors
 * NEMA 14  
@@ -14,3 +17,5 @@
         * LDO 42STH48-2804AC  
   
 * NEMA 21  
+  
+</div>
