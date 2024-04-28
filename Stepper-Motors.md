@@ -1,5 +1,4 @@
-<div style="background-color: #f0f0f0; padding: 10px;">
-    Here is some text with a gray background color!
+<div style="background-color: #f0f0f0; padding: 10px;">  
 
 # Stepper Motors
 ## This is a list of stepper motors
@@ -18,4 +17,4 @@
   
 * NEMA 21  
   
-</div>
+</div>  
