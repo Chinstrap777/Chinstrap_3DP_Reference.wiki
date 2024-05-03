@@ -9,9 +9,9 @@ LDO naming convention - example 42STH48-2504AC =
 "A" 1.8 degree/step (MA denotes 0.9 degree/step)  
 "C" regular temp 80-130C (H denotes high temp 180C)  
   
-NEMA 14  
-NEMA 17  
-LDO NEMA 17  
+## NEMA 14  
+## NEMA 17  
+### LDO NEMA 17  
   
 LDO 42STH48-2504 SERIES - 2.5A  
   
