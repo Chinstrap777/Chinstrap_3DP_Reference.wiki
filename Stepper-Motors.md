@@ -27,7 +27,7 @@ NEMA 14 = 1.4 inch diameter faceplate
 NEMA 17 = 1.7 inch diameter faceplate  
 NEMA 23 = 2.3 inch diameter faceplate  
   
-LDO naming convention - example 42STH48-2504AC =  
+**LDO naming convention** - example 42STH48-2504AC =  
 "42" mm mounting plate (NEMA 17)  
 "STH" Stepper- Hybrid  
 "48mm" body length (can be 60mm also)  
@@ -35,7 +35,7 @@ LDO naming convention - example 42STH48-2504AC =
 "A" 1.8 degree/step (MA denotes 0.9 degree/step)  
 "C" regular temp 80-130C (H denotes high temp 180C)  
   
-Stepperonline naming convention - example 
+**Stepperonline naming convention** - example 
   
 # List of popular stepper motors. 
   
