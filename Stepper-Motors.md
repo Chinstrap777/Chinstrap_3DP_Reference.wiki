@@ -13,7 +13,7 @@ NEMA 14
 NEMA 17  
     * LDO NEMA 17  
   
-LDO 42STH48-2504 SERIES - 2.5A  
+        * LDO 42STH48-2504 SERIES - 2.5A  
 LDO 42STH48-2504AC - 2.5A rating, 24mm D-shaft, 1.8 deg/step [data sheet](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504AC_RevA.pdf?v=1643851583)    /  [torque curve](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504AC_Torque_Curve.pdf?v=1645112191)  
 LDO 42STH48-2504MAC - 2.5A rating, 24mm D-shaft, 0.9 deg/step [data sheet](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504MACF_RevA-technical-datasheet.pdf?v=1667854371) / [torque curve](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504MAC_Torque_Curve.pdf?v=1682626855)  
 LDO 42STH48-2504AH - 2.5A rating, 24mm D-shaft, 1.8 deg/step, high temp    
