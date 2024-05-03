@@ -5,8 +5,8 @@
 * NEMA 14  
 * NEMA 17  
     * LDO 42STH48-2504 SERIES  
-        * LDO 42STH48-2504AC  
-            * LDO 42STH48-2504MAC  
+        * LDO 42STH48-2504AC [data sheet](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504AC_RevA.pdf?v=1643851583) [torque curve](https://cdn.shopify.com/s/files/1/0239/9287/files/LDO-42STH48-2504AC_Torque_Curve.pdf?v=1645112191) 
+        * LDO 42STH48-2504MAC  
         * LDO 42STH48-2504AH    
         * LDO 42STH48-2504AC(S46)  
         * LDO 42STH48-2504AC(S55)  
