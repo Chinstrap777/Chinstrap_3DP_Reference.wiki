@@ -21,7 +21,11 @@
 **Winding Temp:** Maximum temperature motor windings can sustain before damage.  
 
   
-# List of popular stepper motors.
+# List of popular stepper motors.  
+  
+NEMA 14 = 1.4 inch diameter faceplate  
+NEMA 17 = 1.7 inch diameter faceplate  
+NEMA 23 = 2.3 inch diameter faceplate  
   
 LDO naming convention - example 42STH48-2504AC =  
 "42" mm mounting plate (NEMA 17)  
@@ -30,6 +34,8 @@ LDO naming convention - example 42STH48-2504AC =
 "2.5" Amp rating  
 "A" 1.8 degree/step (MA denotes 0.9 degree/step)  
 "C" regular temp 80-130C (H denotes high temp 180C)  
+  
+Stepperonline naming convention - example 
   
 ## NEMA 14  
 ## NEMA 17  
