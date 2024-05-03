@@ -21,7 +21,7 @@
 **Winding Temp:** Maximum temperature motor windings can sustain before damage.  
 
   
-This is a list of popular stepper motors.
+# List of popular stepper motors.
   
 LDO naming convention - example 42STH48-2504AC =  
 "42" mm mounting plate (NEMA 17)  
