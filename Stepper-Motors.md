@@ -3,6 +3,7 @@
 
 # LDO naming convention** - example 42STH48-2504AC = 
 "42" mm mounting plate (NEMA 17)  
+"STH" Stepper- Hybrid  
 "48mm" body length (can be 60mm also)  
 "2.5" Amp rating  
 "A" 1.8 degree/step (MA denotes 0.9 degree/step)  
