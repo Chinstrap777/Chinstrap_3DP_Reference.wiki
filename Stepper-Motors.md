@@ -56,5 +56,5 @@ LDO 42STH48-2804AH(S55) - 2.8A rating, 55mm D-shaft, 1.8 deg/step, high temp [da
   
 ### Stepperonline (OMC)  
     
-NEMA 21  
+## NEMA 21  
   
