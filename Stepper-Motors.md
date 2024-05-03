@@ -35,7 +35,7 @@ LDO naming convention - example 42STH48-2504AC =
   
 ## NEMA 14  
 ## NEMA 17  
-### LDO NEMA 17  
+### LDO    
   
 LDO 42STH48-2504 SERIES - 2.5A  
   
