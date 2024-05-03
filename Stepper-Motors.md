@@ -1,5 +1,3 @@
-# Stepper Motors
-
 Stepper Motor Terminology:  
   
 **Step Angle:** How much of a 360deg circle each full step completes. 1.8 deg/step motors take 200 full steps to complete a revolution. .9 deg/step motors take 400 complete steps. Motors with smaller deg/step values allow for more precise motion.  
