@@ -21,6 +21,10 @@ Creality Mods
   
 Firmware  
 * [Klipper](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klipper) 
-
+* [Marlin]
+* [Reprap]
+* [RatOS]
+* [Smoothieware]  
+  
 Software  
 * [Klippain Shake Tune](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klippain-Shake-Tune)
