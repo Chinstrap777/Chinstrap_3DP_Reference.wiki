@@ -21,7 +21,7 @@ Creality Mods
   
 Firmware  
 * [Klipper](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Klipper) 
-* [Marlin]
+* [Marlin](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Marlin-Firmware)  
 * [Reprap]
 * [RatOS]
 * [Smoothieware]  
