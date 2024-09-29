@@ -1,8 +1,12 @@
-# Printers
-[Voron](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Voron)
-* [Voron 2.4](
-Creality K1  
-* [Creality K1 Wiki](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Creality-K1-Wiki)  
+# Printers  
+[Voron](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Voron)  
+ 
+* [Voron 2.4](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Voron-2.4)  
+ 
+Creality
+* [Creality K1]()  
+ 
+** [Creality K1 Wiki](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Creality-K1-Wiki)  
   
 * [Creality K1 Mods](https://github.com/Chinstrap777/Chinstrap_3DP_Reference/wiki/Creality-K1-Mods) 
   
