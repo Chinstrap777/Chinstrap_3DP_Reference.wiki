@@ -6,7 +6,7 @@
  
 - 0.9 deg/step motors take 400 complete steps. Motors with smaller deg/step values allow for more precise motion.  
   
-**Voltage:** the reference voltage required to make maximum current with the indicated resistance. With chopping stepper drivers used in nearly all 3d printers, this isn’t relevant.  
+**Voltage:** the reference voltage required to make maximum current with the indicated resistance. With chopping stepper drivers used in nearly all 3d printers, this isn’t relevant. Additionally, higher voltages may cause more heating of the motors.  
   
 **Current:** Maximum recommended continuous (RMS) current per coil  
   
