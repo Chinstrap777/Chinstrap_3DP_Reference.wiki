@@ -20,7 +20,7 @@
  
 * [BIQU Extruders](https://biqu.equipment/collections/extruder-hotend-heatsink-j-heat)  
  
-* Creality K1 Extruder AKA Hummingbird [CAD model v1](https://www.printables.com/model/596086-creality-k1-extruder-assembly-cad)  
+* Creality K1 Extruder AKA Hummingbird [CAD model v1](https://www.printables.com/model/596086-creality-k1-extruder-assembly-cad) 
  
 [Creality Wiki](https://wiki.creality.com/en/k1-flagship-series/k1-max/service-part/extruder-kit-replacement)  
  
