@@ -14,6 +14,12 @@
  
 * [Hextrudort Low](https://github.com/VzBoT3D/Vz-HextrudORT)- Direct drive for VZBot  
  
+* [Annex Engineering Sherpa Mini](https://github.com/Annex-Engineering/Sherpa_Mini-Extruder)- Direct Drive or Bowden  
+ 
+* [Annex Engineering Sherpa Micro](https://github.com/Annex-Engineering/Sherpa_Micro-Extruder)- Direct Drive or Bowden  
+ 
+* [BIQU Extruders](https://biqu.equipment/collections/extruder-hotend-heatsink-j-heat)  
+ 
 * [name](link)  
  
 * [name](link)  
