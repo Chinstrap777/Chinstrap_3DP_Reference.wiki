@@ -1,6 +1,10 @@
 # Stepper Motor Terminology:  
   
-**Step Angle:** How much of a 360deg circle each full step completes. 1.8 deg/step motors take 200 full steps to complete a revolution. .9 deg/step motors take 400 complete steps. Motors with smaller deg/step values allow for more precise motion.  
+**Step Angle:** How much of a 360deg circle each full step completes.  
+ 
+- 1.8 deg/step motors take 200 full steps to complete a revolution. Motors with bigger deg/step values allow for more speed at the cost of accuracy.  
+ 
+- 0.9 deg/step motors take 400 complete steps. Motors with smaller deg/step values allow for more precise motion.  
   
 **Voltage:** the reference voltage required to make maximum current with the indicated resistance. With chopping stepper drivers used in nearly all 3d printers, this isn’t relevant.  
   
@@ -8,7 +12,9 @@
   
 **Resistance:** Rated resistance per coil  
   
-**Inductance:** Rated resistance to change in current – a higher inductance means the stepper driver will need to work harder to change direction/speed. Lower the inductance, the faster the motor can react (faster acceleration/jerk) as well as reduce EMF to allow for greater maximum speeds.  
+**Inductance:** Rated resistance to change in current  
+ 
+- A higher inductance means the stepper driver will need to work harder to change direction/speed. Lower the inductance, the faster the motor can react (faster acceleration/jerk) as well as reduce EMF to allow for greater maximum speeds. Increased voltages can help overcome higher inductance, therefore increasing acceleration and speed, but will increase heating of the motors.  
   
 **Holding Torque:** Maximum torque motor can exert while powered. Higher is better.  
   
@@ -23,17 +29,19 @@
   
 # Stepper motor identification  
   
-NEMA 14 = 1.4 inch diameter faceplate  
-NEMA 17 = 1.7 inch diameter faceplate  
-NEMA 23 = 2.3 inch diameter faceplate  
+**NEMA 14** = 1.4 inch diameter faceplate  (most common for extruder motors on direct drive)  
+ 
+**NEMA 17** = 1.7 inch (42mm) diameter faceplate  (most common for axis motors on consumer grade 3D printers)  
+ 
+**NEMA 23** = 2.3 inch diameter faceplate  
   
 **LDO naming convention** - example 42STH48-2504AC =  
-"42" mm mounting plate (NEMA 17)  
-"STH" Stepper- Hybrid  
-"48mm" body length (can be 60mm also)  
-"2.5" Amp rating  
-"A" 1.8 degree/step (MA denotes 0.9 degree/step)  
-"C" regular temp 80-130C (H denotes high temp 180C)  
+- "42" mm mounting plate (NEMA 17)  
+- "STH" Stepper- Hybrid  
+- "48mm" body length (may be 60mm also)  
+- "2.5" Amp rating (RMS)
+- "A" 1.8 degree/step (MA denotes 0.9 degree/step)  
+- "C" regular temp 80-130C (H denotes high temp 180C)  
   
 **Stepperonline naming convention** - example 
   
